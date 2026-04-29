@@ -44,7 +44,7 @@ namespace ExcuseMeSingleton.Services
                 new Excuse { Id = 27, Description = "Система дала синій екран смерті", Category = CategoryEnum.Технічна },
                 new Excuse { Id = 28, Description = "Я займався малюванням коміксу", Category = CategoryEnum.Творча },
                 new Excuse { Id = 29, Description = "А може, запізнення — це свобода?", Category = CategoryEnum.Філософська },
-                new Excuse { Id = 30, Description = "Мій акаунт заблокували", Category = CategoryEnum.Технічна }
+                new Excuse { Id = 30, Description = "Мій акаунт заблокували", Category = CategoryEnum.Технічна },
                 new Excuse { Id = 31, Description = "Стояв в черзі за пивом та чіпсами", Category = CategoryEnum.Творча },
                 new Excuse { Id = 32, Description = "Я плакав через ціни на бензин", Category = CategoryEnum.Філософська }
             };
