@@ -1,0 +1,37 @@
+﻿@model Excuse
+
+@{
+    ViewData["Title"] = "Відмазки";
+}
+
+<div class="container mt-5">
+    <div class="card text-center shadow-lg">
+        <div class="card-header bg-primary text-white">
+            Випадкова відмазка
+        </div>
+        <div class="card-body">
+            <h5 class="card-title">@Model.Category</h5>
+            <p class="card-text fs-4" id="excuseText">@Model.Description</p>
+            <button id="newExcuseBtn" class="btn btn-outline-primary">Ще одну</button>
+        </div>
+        <div class="card-footer text-muted">
+            Переглядів: @ViewBag.ViewCount
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        document.getElementById("newExcuseBtn").addEventListener("click", function () {
+                fetch('@Url.Action("GetRandom", "Home")')
+                    .then(response => response.json())
+                    .then(data => {
+                        document.getElementById("excuseText").innerText = data.description;
+                        document.querySelector(".card-title").innerText = data.category;
+                        document.querySelector(".card-footer").innerText = "Переглядів: " + data.viewCount;
+                    });
+
+        });
+    </script>
+}
+
